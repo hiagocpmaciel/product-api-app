@@ -7,13 +7,15 @@ This is a simple React application that serves as the frontend for the Product A
 To get started with the frontend application, follow these steps:
 
 1. **Clone the repository**:
+
    ```
    git clone <repository-url>
-   cd product-api-app/frontend
+   cd frontend
    ```
 
 2. **Install dependencies**:
    Make sure you have Node.js installed. Then run:
+
    ```
    npm install
    ```

@@ -34,7 +34,7 @@ This project is a simple RESTful API for managing products, built using .NET Cor
    ```
 2. Navigate to the backend directory:
    ```
-   cd product-api-app/backend/ProductApi
+   cd backend/ProductApi
    ```
 3. Restore the dependencies:
    ```
@@ -57,7 +57,7 @@ This project is a simple RESTful API for managing products, built using .NET Cor
 
 1. Navigate to the frontend directory:
    ```
-   cd product-api-app/frontend
+   cd frontend
    ```
 2. Install dependencies:
    ```
