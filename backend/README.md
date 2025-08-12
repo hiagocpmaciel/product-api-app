@@ -1,19 +1,22 @@
 # Product API Application
 
 ## Overview
+
 This project is a simple RESTful API for managing products, built using .NET Core (version 6 or higher) for the backend and React for the frontend. The API allows users to create and retrieve products, with data stored in an in-memory database using Entity Framework.
 
 ## Backend
 
 ### Technologies Used
+
 - .NET Core 6
 - Entity Framework Core
 - SQLite (InMemory)
 - Swagger for API documentation
 
 ### Endpoints
+
 - **POST /produto**: Create a new product.
-  - Request Body: 
+  - Request Body:
     ```json
     {
       "name": "Product Name",
@@ -24,13 +27,14 @@ This project is a simple RESTful API for managing products, built using .NET Cor
 - **GET /produto**: Retrieve a list of all products.
 
 ### Setup Instructions
+
 1. Clone the repository:
    ```
    git clone <repository-url>
    ```
 2. Navigate to the backend directory:
    ```
-   cd product-api-app/backend
+   cd product-api-app/backend/ProductApi
    ```
 3. Restore the dependencies:
    ```
@@ -45,10 +49,12 @@ This project is a simple RESTful API for managing products, built using .NET Cor
 ## Frontend
 
 ### Technologies Used
+
 - React
 - TypeScript
 
 ### Setup Instructions
+
 1. Navigate to the frontend directory:
    ```
    cd product-api-app/frontend
@@ -63,6 +69,7 @@ This project is a simple RESTful API for managing products, built using .NET Cor
    ```
 
 ## Project Structure
+
 ```
 product-api-app
 ├── backend
@@ -86,4 +93,5 @@ product-api-app
 ```
 
 ## Conclusion
+
 This project serves as a foundational example of building a RESTful API with .NET Core and a React frontend. It demonstrates best practices in code organization, API design, and the use of modern web technologies.
