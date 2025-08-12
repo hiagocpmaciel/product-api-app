@@ -31,7 +31,7 @@ product-api-app
 
 ## Backend Setup
 
-1. Navigate to the `backend` directory.
+1. Navigate to the `backend/ProductApi` directory.
 2. Restore the dependencies using the command:
    ```
    dotnet restore
